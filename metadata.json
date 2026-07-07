@@ -1,0 +1,6 @@
+{
+  "name": "Fish Supplier Admin",
+  "description": "Portal admin premium untuk mengelola pesanan, stok inventori ikan, laporan pengiriman, dan tren penjualan harian secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
